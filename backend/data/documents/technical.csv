@@ -1,0 +1,8 @@
+error_code,issue,possible_cause,solution,department
+AUTH-401,User is automatically logged out,Session token expired or invalid,Check token expiry and refresh the authentication token; ask the user to sign in again if refresh fails,Information Technology
+DB-500,Database connection failed,Database server is unavailable or connection settings are incorrect,"Check database health, network access, credentials, and connection settings before retrying",Information Technology
+API-429,Too many API requests,The client exceeded the API rate limit,"Apply exponential backoff, respect the Retry-After header when present, and retry within the documented limit",Information Technology
+IMG-404,Product image not found,"The image URL or storage path is incorrect, or the file was removed","Verify the image URL, object key, and storage permissions; replace broken references",Information Technology
+PAY-502,Payment gateway unavailable,The payment provider timed out or returned a gateway error,"Check provider status, log the transaction reference, and retry safely without creating duplicate charges",Information Technology
+CORS-001,Browser blocks a cross-origin request,The server response does not include the required CORS headers,Configure the API to allow the exact frontend origin and handle OPTIONS preflight requests,Information Technology
+AUTH-403,User receives access denied,The authenticated user lacks the required role or permission,Verify the user's role and resource permissions; do not bypass authorization checks,Information Technology

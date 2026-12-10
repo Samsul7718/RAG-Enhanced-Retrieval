@@ -1,0 +1,24 @@
+COMPANY REFUND POLICY
+Department: Finance
+Policy ID: FIN-REF-001
+Last Updated: December 2026
+
+1. Refund Eligibility
+Customers may request a refund within 30 calendar days of the original purchase date.
+
+2. Return Conditions
+The product must be unused and returned in its original packaging. Proof of purchase, such as an order confirmation or receipt, is required.
+
+3. Refund Processing Time
+Once the returned product has been received and inspected, an approved refund is processed within 5 to 7 business days. The time taken for the amount to appear in the customer's account may depend on the payment provider.
+
+4. Non-Refundable Items
+Digital products, gift cards, and customized products are not eligible for refunds unless required by applicable law.
+
+5. How to Request a Refund
+Customers must submit a refund request through the customer support portal and include their order number and reason for the request.
+
+6. Refund Status
+Customers can check the status of a submitted refund request through the customer support portal.
+
+Note: This is fictional sample policy content created for a RAG demonstration. It is not a real company's policy.
